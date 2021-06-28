@@ -1,6 +1,6 @@
 **About the project**
 
-[https://github.com/albadi132/PCPAPP/wiki](PCP)
+[PCP](https://github.com/albadi132/PCPAPP/wiki)
 
 **preparing the work environment**
 
