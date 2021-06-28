@@ -8,6 +8,11 @@
 
 **project installation**
 
+* For developers and testers
+
+* For publication
+
+
 **Administration and function**
 
 * Module Authentication
