@@ -14,6 +14,7 @@
 
 * For publication
 
+[install in apache server](https://github.com/albadi132/PCPAPP/wiki/For-publication)
 
 **Administration and function**
 
