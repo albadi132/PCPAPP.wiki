@@ -20,14 +20,20 @@
 
 * Authentication Module 
 
-[Authentication](https://github.com/albadi132/PCPAPP/wiki/Authentication)
+  [Authentication](https://github.com/albadi132/PCPAPP/wiki/Authentication)
 
 * Users Module 
 
-[Users](https://github.com/albadi132/PCPAPP/wiki/Users)
+  [Users](https://github.com/albadi132/PCPAPP/wiki/Users)
 
 * Problem Module 
 
+  [Problem](https://github.com/albadi132/PCPAPP/wiki/Problem)
+
 * Contest Module 
 
+  [Contest](https://github.com/albadi132/PCPAPP/wiki/Contest)
+
 * Judging Module 
+
+  [Judging](https://github.com/albadi132/PCPAPP/wiki/Judging)
