@@ -15,12 +15,12 @@
 
 **Administration and function**
 
-* Module Authentication
+* Authentication Module 
 
-* Module Users  
+* Users Module 
 
-* Module Problem Library
+* Problem Module 
 
-* Module Contest
+* Contest Module 
 
-* Module Judging
+* Judging Module 
