@@ -27,7 +27,13 @@ official website for [MySql](https://www.mysql.com/).
 
 *Install the required packages*
 ```
- sudo apt-get update
- sudo apt-get install wget
+sudo apt-get install mysql-server
+
+sudo mysql -u root
+
+create database PCP;
+
+create user 'pcp'@'localhost' identified by 'pcppassword';
+GRANT ALL PRIVILEGES ON PCP.* TO 'pcp'@'localhost' WITH GRANT OPTION; 
 ```
 
