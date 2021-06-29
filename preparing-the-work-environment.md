@@ -36,3 +36,6 @@ create user 'pcp'@'localhost' identified by 'pcppassword';
 GRANT ALL PRIVILEGES ON PCP.* TO 'pcp'@'localhost' WITH GRANT OPTION; 
 ```
 
+## Install NPM
+
+`sudo apt install npm`
