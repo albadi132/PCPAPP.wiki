@@ -24,3 +24,15 @@ This page can be accessed only for accounts with admin and manager privileges.
 **Auto-judging system depends on test cases!**
 
 Judging is done in whether the solution presented in this question is correct on the experience of variable inputs and measuring their conformity with the expected outputs. Please note that in order for the question to be counted in the library, it must contain at least one test case. Also, the time required to carry out each test must be determined separately, so that the solution does not fall into not end loop problem. Finally, it should be noted that the time for executing all tests does not exceed a minute (60 seconds) in line with the HTTP Request waiting time, So that the request is not stopped before the tests are finished, and this can be changed from the PHP.ini settings, but we do not recommend that.
+
+For each question there are test case that can be added, modified and deleted through `www.domain.com/controlpanel/problems/testcase/{problemid}`
+
+**The following must be provided when adding a test case**
+
+> input
+
+> expected output (It is based on the previous inputs that the presented solution is expected to show)
+
+> Estimated time to complete the test case
+
+When setting a test or more, the question can be used in competitions.
