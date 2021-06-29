@@ -9,18 +9,17 @@ After the system completes the installation, make sure that it has been successf
 
 _We recommend that the version be PHP 7 and higher_
 
+`sudo apt-get install php7.4`
+
 After the installation is completed, we need to install the necessary plugins.
 
 Requirement plugins:
-- phpunit
 
-`sudo apt-get install -y phpunit`
-- php-mysql
+```
+sudo apt install php-curl php-cli php-mbstring git unzip  php7.4-mysql php7.4-dom php7.4-xml php7.4-xmlwriter phpunit php-mbstring php-xml
+sudo apt install php-gd
+```
 
-`sudo apt-get install php-mysql`
-- GD library
-
-`sudo apt install php-gd`
 
 ## Install MySql
 official website for [MySql](https://www.mysql.com/).
