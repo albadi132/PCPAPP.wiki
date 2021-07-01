@@ -37,3 +37,5 @@
 * Judging Module 
 
   [Judging](https://github.com/albadi132/PCPAPP/wiki/Judging)
+[Installation C++ compilers](https://github.com/albadi132/PCPAPP/wiki/Installation-C---compilers)
+
