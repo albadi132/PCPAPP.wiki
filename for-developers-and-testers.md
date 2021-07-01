@@ -41,7 +41,7 @@ then we create a file called .env using command `nano .env` and paste the follow
 APP_NAME=PCP
 APP_ENV=local
 APP_KEY=
-APP_DEBUG=false
+APP_DEBUG=true
 APP_URL=http://localhost
 
 LOG_CHANNEL=stack
