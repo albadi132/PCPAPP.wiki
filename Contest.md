@@ -13,12 +13,21 @@ This page can be accessed only for accounts with admin and manager privileges.
 
 > contests logo
 
-> Weight the question in points (difficulty level)
+> Start Time & End Time
 
-* Edit existing questions.
-* Activate and deactivate the question, as the questions cannot be deleted, but they can be hidden from the library.
+> Competition type (private & open)
+
+> Participation type (Team & Individual)
+
+> Competition terms (optional)
+
+> Competition prizes (optional)
+
+> Image to customize the theme (optional)
+
+* Edit existing contests.
+* Activate and deactivate the contests, as the contests cannot be deleted.
+
+Secondly, the competition can be accessed through a `www.domain.com/competition/{name}` and it can be accessed according to the permissions
 
 
-**When creating questions, the question is not added to the library until after adding at least one test case**
-
-**Auto-judging system depends on test cases!**
