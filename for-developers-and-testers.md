@@ -43,6 +43,7 @@ APP_ENV=local
 APP_KEY=
 APP_DEBUG=true
 APP_URL=http://localhost
+APP_SECRET=
 
 LOG_CHANNEL=stack
 LOG_LEVEL=debug
@@ -89,6 +90,9 @@ MIX_PUSHER_APP_KEY="${PUSHER_APP_KEY}"
 MIX_PUSHER_APP_CLUSTER="${PUSHER_APP_CLUSTER}"
 
 ```
+Note:
+
+In `APP_SECRET` write any SECRET key for your app
 
 If you use the same settings and database, there is no need for you to change except these fields. You must put the application email and password.
 
